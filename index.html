@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="estils.css" >
+    <title>Intranet Login </title>
+</head>
+<body>
+<div class="container">
+    <h1>Intranet Login</h1>
+    <p class="subtitle">Desxifra el codi per accedir a la zona privada</p>
+
+    <div class="codi-box">
+        <span class="codi-label">Codi xifrat actual:</span>
+        <span id="codiXifrat" class="codi-valor">----</span>
+    </div>
+
+    <label for="paraulaSecreta">Paraula secreta desencriptada:</label>
+    <input type="text" id="paraulaSecreta" autocomplete="off" />
+
+    <div class="botons">
+        <button id="btnComprova" class="btn-primary">Comprova accés</button>
+        <button id="btnNouCodi" class="btn-secondary">Nou codi</button>
+    </div>
+
+    <p id="missatge" class="missatge"></p>
+
+    <section id="zonaPrivada" class="zona-privada">
+        <h2>Zona privada</h2>
+        <p>🎉 Enhorabona! Has desxifrat correctament el codi.</p>
+    </section>
+</div>
+
+<script>
+
+</script>
+<script src="index.js"></script>
+</body>
+</html>
