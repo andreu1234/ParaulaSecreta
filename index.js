@@ -15,14 +15,23 @@ const missatge = document.getElementById("missatge");
 const zonaPrivada = document.getElementById("zonaPrivada");
 
 
-// Xifra una paraula segons unes regles inventades
+// OBLIGATORI: Xifra una paraula segons unes regles inventades
 function xifraParaula(paraula) {
+    
 }
-// Inicialitza un nou codi xifrat
+
+
+// OBLIGATORI: Comprova si l'usuari pot accedir
+function comprovaAcces() {
+    const respostaUsuari = inputParaulaSecreta.value.trim();
+
+}
+
+// OPCIONAL: Inicialitza una nova paraula aleatòria quan carrega
 function generaNouCodi() {
 }
 
-// Mostra missatge al paràgraf corresponent
+// OPCIONAL: Mostra missatge al paràgraf corresponent
 function mostraMissatge(text, tipus) {
     missatge.textContent = text;
     missatge.classList.remove("error", "ok");
@@ -32,12 +41,6 @@ function mostraMissatge(text, tipus) {
     } else if (tipus === "ok") {
         missatge.classList.add("ok");
     }
-}
-
-// Comprova si l'usuari pot accedir
-function comprovaAcces() {
-    const respostaUsuari = inputParaulaSecreta.value.trim();
-
 }
 
 // Quan la pàgina carregui, generem un primer codi
